@@ -1,0 +1,62 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Testing
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local environment files
+.env
+.env.*
+local_settings.py
+
+# Model weights, large binaries and datasets (ignore by default)
+mask_detector.h5
+dataset/
+face_detector/*.caffemodel
+face_detector/*.h5
+face_detector/*.pb
+face_detector/*.onnx
+face_detector/*.bin
+face_detector/*.dat

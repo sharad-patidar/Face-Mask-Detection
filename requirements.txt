@@ -1,0 +1,6 @@
+tensorflow>=2.13
+imutils==0.5.3
+numpy>=1.23
+opencv-python>=4.8
+matplotlib>=3.7
+scipy>=1.10
